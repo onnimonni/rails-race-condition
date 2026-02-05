@@ -44,6 +44,9 @@ gem "image_processing", "~> 1.2"
 gem "sidekiq"
 gem "redis"
 
+# Advisory locks for preventing race conditions
+gem "with_advisory_lock"
+
 group :development, :test do
   # RSpec for testing
   gem "rspec-rails"
